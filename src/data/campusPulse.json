@@ -1,0 +1,125 @@
+{
+  "facilities": [
+    {
+      "id": "fac-lib",
+      "name": "Central Library (Reading Hall 1 & 2)",
+      "category": "Study Space",
+      "status": "Moderate",
+      "occupancy": 64,
+      "seatsFree": 42,
+      "totalSeats": 120,
+      "waitTime": "No wait",
+      "lastUpdated": "4 mins ago",
+      "updatedBy": "Crowd Verified (14 students)"
+    },
+    {
+      "id": "fac-cafe",
+      "name": "Main Mess & Nescafe Counter",
+      "category": "Dining",
+      "status": "Packed",
+      "occupancy": 89,
+      "seatsFree": 12,
+      "totalSeats": 110,
+      "waitTime": "~12 min queue",
+      "lastUpdated": "2 mins ago",
+      "updatedBy": "Crowd Verified (23 students)"
+    },
+    {
+      "id": "fac-gym",
+      "name": "Student Fitness & Gym Arena",
+      "category": "Sports",
+      "status": "Quiet",
+      "occupancy": 28,
+      "seatsFree": 25,
+      "totalSeats": 35,
+      "waitTime": "Squat rack free",
+      "lastUpdated": "9 mins ago",
+      "updatedBy": "Crowd Verified (6 students)"
+    },
+    {
+      "id": "fac-lab",
+      "name": "24x7 Innovation & Coding Lab",
+      "category": "Lab",
+      "status": "Moderate",
+      "occupancy": 52,
+      "seatsFree": 24,
+      "totalSeats": 50,
+      "waitTime": "High-speed PCs free",
+      "lastUpdated": "6 mins ago",
+      "updatedBy": "Crowd Verified (9 students)"
+    }
+  ],
+  "freebies": [
+    {
+      "id": "free-1",
+      "title": "Leftover Domino's Pizza & Cold Drinks",
+      "location": "Main Auditorium Lobby (Ground Floor)",
+      "source": "IEEE TechTalk Event",
+      "quantityLeft": "~12 boxes left",
+      "postedAt": "8 mins ago",
+      "postedBy": "Verified Student",
+      "claims": 19,
+      "active": true
+    },
+    {
+      "id": "free-2",
+      "title": "Free Filter Coffee & Samosas",
+      "location": "Placement Cell Lounge, Block C",
+      "source": "Alumni Fireside Chat",
+      "quantityLeft": "Plenty available till 11 AM",
+      "postedAt": "22 mins ago",
+      "postedBy": "Placement Volunteer",
+      "claims": 31,
+      "active": true
+    },
+    {
+      "id": "free-3",
+      "title": "Free Hackathon Stickers & Notebooks",
+      "location": "Incubation Center Desk",
+      "source": "DevClub Orientation",
+      "quantityLeft": "Around 25 kits left",
+      "postedAt": "45 mins ago",
+      "postedBy": "DevClub Lead",
+      "claims": 14,
+      "active": true
+    }
+  ],
+  "rides": [
+    {
+      "id": "ride-1",
+      "driver": "Aarav Khanna (4th Yr ECE)",
+      "from": "Campus Main Gate",
+      "to": "Central Railway Station",
+      "departure": "Today, 05:30 PM",
+      "vehicle": "Cab Split (Uber Go)",
+      "seatsTotal": 4,
+      "seatsLeft": 2,
+      "farePerPerson": "Rs. 90",
+      "joinedBy": []
+    },
+    {
+      "id": "ride-2",
+      "driver": "Sneha Iyer (3rd Yr CSE)",
+      "from": "Metro Pillar 42 -> Campus",
+      "to": "Tech Block North Gate",
+      "departure": "Tomorrow, 08:20 AM",
+      "vehicle": "Auto Split",
+      "seatsTotal": 3,
+      "seatsLeft": 1,
+      "farePerPerson": "Rs. 35",
+      "joinedBy": []
+    },
+    {
+      "id": "ride-3",
+      "driver": "Kabir Malhotra (MBA)",
+      "from": "Hostel Block B",
+      "to": "Airport Terminal 2",
+      "departure": "Saturday, 06:00 AM",
+      "vehicle": "Personal Hatch (Verified ID)",
+      "seatsTotal": 3,
+      "seatsLeft": 2,
+      "farePerPerson": "Rs. 180",
+      "joinedBy": []
+    }
+  ]
+}

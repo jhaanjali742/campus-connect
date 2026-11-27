@@ -1,0 +1,85 @@
+{
+  "confessions": [
+    {
+      "id": "conf-1",
+      "tag": "Academic Q&A",
+      "text": "Honestly, I still get confused between 3NF and BCNF in DBMS when there are multiple candidate keys. Can someone explain it in 2 simple lines without textbook jargon?",
+      "timestamp": "18 mins ago",
+      "relatableCount": 24,
+      "flagged": false,
+      "needsCounselingBanner": false,
+      "replies": [
+        "3NF says every non-prime attribute depends only on a superkey. BCNF goes stricter: EVERY determinant on the left side (even for prime attributes) must be a superkey!",
+        "Think: 3NF allows X -> A if A is part of a key. BCNF bans even that unless X is a superkey."
+      ]
+    },
+    {
+      "id": "conf-2",
+      "tag": "Peer Venting",
+      "text": "Feeling super overwhelmed with 3 back-to-back lab evaluations plus hackathon prep this week. Trying to take it one task at a time, glad others here feel the same.",
+      "timestamp": "1 hour ago",
+      "relatableCount": 41,
+      "flagged": false,
+      "needsCounselingBanner": true,
+      "replies": [
+        "You're definitely not alone! Take a 20-min walk near the central lawn and knock out the easiest lab first."
+      ]
+    },
+    {
+      "id": "conf-3",
+      "tag": "Campus Tip",
+      "text": "Pro tip: Block B 3rd floor water cooler has the coldest water and the quietest charging sockets between classes.",
+      "timestamp": "3 hours ago",
+      "relatableCount": 33,
+      "flagged": false,
+      "needsCounselingBanner": false,
+      "replies": []
+    }
+  ],
+  "lostFound": [
+    {
+      "id": "lf-1",
+      "status": "Found",
+      "item": "Student ID Card (CS24B1091 - Ishaan)",
+      "building": "Main Auditorium",
+      "spot": "Near Row D seats after morning seminar",
+      "pin": { "x": 24, "y": 36 },
+      "postedAt": "25 mins ago",
+      "contact": "Handed to Security Desk",
+      "claimed": false
+    },
+    {
+      "id": "lf-2",
+      "status": "Lost",
+      "item": "Black MacBook USB-C 65W Charger",
+      "building": "Central Library",
+      "spot": "Reading Hall 2, Desk 14",
+      "pin": { "x": 58, "y": 28 },
+      "postedAt": "1 hour ago",
+      "contact": "Ping via Lost & Found Desk",
+      "claimed": false
+    },
+    {
+      "id": "lf-3",
+      "status": "Found",
+      "item": "Milton Steel Water Bottle (Blue)",
+      "building": "Tech Block B",
+      "spot": "Outside Room B-204",
+      "pin": { "x": 74, "y": 64 },
+      "postedAt": "2 hours ago",
+      "contact": "Kept at Block B Notice Desk",
+      "claimed": false
+    },
+    {
+      "id": "lf-4",
+      "status": "Lost",
+      "item": "White Earbuds Case with Green Sleeve",
+      "building": "Cafeteria",
+      "spot": "Outdoor wooden tables",
+      "pin": { "x": 38, "y": 72 },
+      "postedAt": "3 hours ago",
+      "contact": "Reward: Free iced coffee!",
+      "claimed": false
+    }
+  ]
+}

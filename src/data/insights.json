@@ -1,0 +1,93 @@
+{
+  "reviews": [
+    {
+      "id": "rev-1",
+      "courseCode": "CS501",
+      "courseName": "Database Management Systems",
+      "professor": "Dr. Arvind Mehta",
+      "overallRating": 4.6,
+      "workload": "Moderate",
+      "grading": "Fair & Transparent",
+      "attendancePolicy": "Strict 75% (Marks every lecture)",
+      "reviewText": "Explains normalization and SQL joins with real industry schemas. Solve his tutorial sheets—70% of midterm questions come from similar patterns.",
+      "verifiedBatch": "Verified .edu · 5th Sem",
+      "helpfulCount": 28
+    },
+    {
+      "id": "rev-2",
+      "courseCode": "CS502",
+      "courseName": "Operating Systems",
+      "professor": "Prof. Kavita Nair",
+      "overallRating": 4.2,
+      "workload": "Heavy (Weekly Labs)",
+      "grading": "Moderate",
+      "attendancePolicy": "Flexible if lab submissions are on time",
+      "reviewText": "Great conceptual clarity on paging and deadlocks. Labs take 3-4 hours weekly so start early before Friday deadlines.",
+      "verifiedBatch": "Verified .edu · 5th Sem",
+      "helpfulCount": 19
+    },
+    {
+      "id": "rev-3",
+      "courseCode": "CS503",
+      "courseName": "Computer Networks",
+      "professor": "Prof. Siddharth Rao",
+      "overallRating": 3.9,
+      "workload": "Light-Moderate",
+      "grading": "Strict on numerical steps",
+      "attendancePolicy": "Strict (No proxy tolerated)",
+      "reviewText": "Subnetting & TCP congestion control numericals are heavily weighted. Keep Wireshark screenshots neat for full lab credit.",
+      "verifiedBatch": "Verified .edu · 6th Sem",
+      "helpfulCount": 15
+    }
+  ],
+  "pyqVault": [
+    {
+      "id": "pyq-1",
+      "title": "DBMS Mid-Sem Question Papers (2022-2025) + Solved Keys",
+      "subject": "CS501 - DBMS",
+      "semester": "5th Sem",
+      "type": "PYQ Pack",
+      "uploader": "Anjali Jha",
+      "pointsReward": 40,
+      "unlockCost": 0,
+      "downloads": 184,
+      "previewSummary": "Includes 4 solved papers covering ER modeling, Relational Algebra, BCNF decomposition, and B+ Trees."
+    },
+    {
+      "id": "pyq-2",
+      "title": "Operating Systems Handwritten Cheat Sheet (Deadlocks & Paging)",
+      "subject": "CS502 - OS",
+      "semester": "5th Sem",
+      "type": "Lecture Notes",
+      "uploader": "Rohan Verma",
+      "pointsReward": 30,
+      "unlockCost": 20,
+      "downloads": 129,
+      "previewSummary": "14-page clean color-coded summary of CPU scheduling formulas, Banker's algorithm, and Page Replacement."
+    },
+    {
+      "id": "pyq-3",
+      "title": "Computer Networks Subnetting & Routing Solved Workbook",
+      "subject": "CS503 - CN",
+      "semester": "5th Sem",
+      "type": "Lab & PYQ",
+      "uploader": "Sneha Iyer",
+      "pointsReward": 35,
+      "unlockCost": 25,
+      "downloads": 97,
+      "previewSummary": "Step-by-step CIDR, VLSM, Dijkstra, and Bellman-Ford problems asked in previous end-semester exams."
+    },
+    {
+      "id": "pyq-4",
+      "title": "Software Engineering UML & Agile Case Studies",
+      "subject": "CS504 - SE",
+      "semester": "5th Sem",
+      "type": "Lecture Notes",
+      "uploader": "Aarav Khanna",
+      "pointsReward": 25,
+      "unlockCost": 0,
+      "downloads": 76,
+      "previewSummary": "Ready templates for Use-Case, Sequence diagrams, and COCOMO estimation numericals."
+    }
+  ]
+}

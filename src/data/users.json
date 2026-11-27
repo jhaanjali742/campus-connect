@@ -1,0 +1,54 @@
+[
+  {
+    "id": "stu-101",
+    "name": "Anjali Jha",
+    "password": "student123",
+    "role": "student",
+    "branch": "B.Tech CSE (Data Science & AI)",
+    "semester": "2nd Year",
+    "campus": "GLA University · Greater Noida Campus",
+    "campusPoints": 420,
+    "parentId": "par-201"
+  },
+  {
+    "id": "stu-102",
+    "name": "Rohan Verma",
+    "password": "student123",
+    "role": "student",
+    "rollNo": "CS24B1088",
+    "branch": "B.Tech Computer Science",
+    "semester": "5th Semester",
+    "campusPoints": 310,
+    "parentId": "par-202",
+    "collegeEmail": "rohan.verma@campusconnect.edu"
+  },
+  {
+    "id": "par-201",
+    "name": "Rajesh Sharma",
+    "password": "parent123",
+    "role": "parent",
+    "wardId": "stu-101",
+    "wardName": "Anjali Jha",
+    "relation": "Father",
+    "phone": "+91 98765 43210"
+  },
+  {
+    "id": "par-202",
+    "name": "Meera Verma",
+    "password": "parent123",
+    "role": "parent",
+    "wardId": "stu-102",
+    "wardName": "Rohan Verma",
+    "relation": "Mother",
+    "phone": "+91 98111 22334"
+  },
+  {
+    "id": "auth-301",
+    "name": "Dr. Arvind Mehta",
+    "password": "admin123",
+    "role": "authority",
+    "designation": "Head of Department (CSE) & Academic Coordinator",
+    "department": "Computer Science & Engineering",
+    "employeeId": "FAC-CSE-019"
+  }
+]

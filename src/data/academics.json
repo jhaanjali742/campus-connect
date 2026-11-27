@@ -1,0 +1,216 @@
+{
+  "attendance": {
+    "stu-101": [
+      {
+        "code": "CS501",
+        "subject": "Database Management Systems",
+        "faculty": "Dr. Arvind Mehta",
+        "attended": 26,
+        "total": 30,
+        "lastUpdated": "Today, 09:15 AM"
+      },
+      {
+        "code": "CS502",
+        "subject": "Operating Systems",
+        "faculty": "Prof. Kavita Nair",
+        "attended": 21,
+        "total": 28,
+        "lastUpdated": "Yesterday, 03:40 PM"
+      },
+      {
+        "code": "CS503",
+        "subject": "Computer Networks",
+        "faculty": "Prof. Siddharth Rao",
+        "attended": 18,
+        "total": 26,
+        "lastUpdated": "Yesterday, 11:20 AM"
+      },
+      {
+        "code": "CS504",
+        "subject": "Software Engineering",
+        "faculty": "Dr. Neha Kulkarni",
+        "attended": 23,
+        "total": 25,
+        "lastUpdated": "2 days ago"
+      },
+      {
+        "code": "CS505",
+        "subject": "Machine Learning Lab",
+        "faculty": "Prof. Arjun Sen",
+        "attended": 14,
+        "total": 16,
+        "lastUpdated": "3 days ago"
+      }
+    ],
+    "stu-102": [
+      {
+        "code": "CS501",
+        "subject": "Database Management Systems",
+        "faculty": "Dr. Arvind Mehta",
+        "attended": 20,
+        "total": 30,
+        "lastUpdated": "Today, 09:15 AM"
+      },
+      {
+        "code": "CS502",
+        "subject": "Operating Systems",
+        "faculty": "Prof. Kavita Nair",
+        "attended": 20,
+        "total": 28,
+        "lastUpdated": "Yesterday, 03:40 PM"
+      },
+      {
+        "code": "CS503",
+        "subject": "Computer Networks",
+        "faculty": "Prof. Siddharth Rao",
+        "attended": 21,
+        "total": 26,
+        "lastUpdated": "Yesterday, 11:20 AM"
+      },
+      {
+        "code": "CS504",
+        "subject": "Software Engineering",
+        "faculty": "Dr. Neha Kulkarni",
+        "attended": 19,
+        "total": 25,
+        "lastUpdated": "2 days ago"
+      },
+      {
+        "code": "CS505",
+        "subject": "Machine Learning Lab",
+        "faculty": "Prof. Arjun Sen",
+        "attended": 11,
+        "total": 16,
+        "lastUpdated": "3 days ago"
+      }
+    ]
+  },
+  "assignments": [
+    {
+      "id": "asg-1",
+      "subject": "Database Management Systems",
+      "code": "CS501",
+      "title": "ER Diagram & BCNF Normalization Case Study",
+      "dueDate": "2026-12-01",
+      "priority": "High",
+      "completedBy": []
+    },
+    {
+      "id": "asg-2",
+      "subject": "Operating Systems",
+      "code": "CS502",
+      "title": "CPU Scheduling Simulator in C/Python",
+      "dueDate": "2026-12-04",
+      "priority": "Medium",
+      "completedBy": ["stu-101"]
+    },
+    {
+      "id": "asg-3",
+      "subject": "Computer Networks",
+      "code": "CS503",
+      "title": "Wireshark TCP Handshake Packet Analysis",
+      "dueDate": "2026-12-06",
+      "priority": "High",
+      "completedBy": []
+    },
+    {
+      "id": "asg-4",
+      "subject": "Software Engineering",
+      "code": "CS504",
+      "title": "SRS Document & Sprint Backlog Draft",
+      "dueDate": "2026-12-10",
+      "priority": "Low",
+      "completedBy": []
+    }
+  ],
+  "schedule": [
+    {
+      "day": "Monday",
+      "slots": [
+        { "time": "09:00 - 10:00", "code": "CS501", "subject": "Database Management Systems", "room": "Block B-204", "faculty": "Dr. Arvind Mehta" },
+        { "time": "10:15 - 11:15", "code": "CS502", "subject": "Operating Systems", "room": "Block A-102", "faculty": "Prof. Kavita Nair" },
+        { "time": "11:30 - 12:30", "code": "CS503", "subject": "Computer Networks", "room": "Block B-301", "faculty": "Prof. Siddharth Rao" },
+        { "time": "02:00 - 04:00", "code": "CS505", "subject": "Machine Learning Lab", "room": "AI Lab 2", "faculty": "Prof. Arjun Sen" }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "slots": [
+        { "time": "09:00 - 10:00", "code": "CS504", "subject": "Software Engineering", "room": "Block C-105", "faculty": "Dr. Neha Kulkarni" },
+        { "time": "10:15 - 11:15", "code": "CS501", "subject": "Database Management Systems", "room": "Block B-204", "faculty": "Dr. Arvind Mehta" },
+        { "time": "01:30 - 03:30", "code": "CS501L", "subject": "DBMS SQL Lab", "room": "Computing Lab 1", "faculty": "Dr. Arvind Mehta" }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "slots": [
+        { "time": "09:00 - 10:00", "code": "CS503", "subject": "Computer Networks", "room": "Block B-301", "faculty": "Prof. Siddharth Rao" },
+        { "time": "10:15 - 11:15", "code": "CS502", "subject": "Operating Systems", "room": "Block A-102", "faculty": "Prof. Kavita Nair" },
+        { "time": "11:30 - 12:30", "code": "CS504", "subject": "Software Engineering", "room": "Block C-105", "faculty": "Dr. Neha Kulkarni" }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "slots": [
+        { "time": "09:00 - 10:00", "code": "CS501", "subject": "Database Management Systems", "room": "Block B-204", "faculty": "Dr. Arvind Mehta" },
+        { "time": "10:15 - 12:15", "code": "CS502L", "subject": "OS Shell Lab", "room": "Systems Lab 3", "faculty": "Prof. Kavita Nair" },
+        { "time": "02:00 - 03:00", "code": "CS503", "subject": "Computer Networks", "room": "Block B-301", "faculty": "Prof. Siddharth Rao" }
+      ]
+    },
+    {
+      "day": "Friday",
+      "slots": [
+        { "time": "09:00 - 10:00", "code": "CS504", "subject": "Software Engineering", "room": "Block C-105", "faculty": "Dr. Neha Kulkarni" },
+        { "time": "10:15 - 11:15", "code": "CS505", "subject": "Machine Learning Seminar", "room": "Seminar Hall 1", "faculty": "Prof. Arjun Sen" },
+        { "time": "11:30 - 12:30", "code": "MENTOR", "subject": "Project Mentoring Hour", "room": "Incubation Hub", "faculty": "Dr. Arvind Mehta" }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Mid-Semester Exam Schedule Released",
+      "body": "Mid-term exams begin Dec 4. Minimum 75% attendance is mandatory for hall ticket clearance.",
+      "author": "Dr. Arvind Mehta (HOD CSE)",
+      "category": "Exam",
+      "date": "Today, 08:15 AM",
+      "urgent": true
+    },
+    {
+      "id": "ann-2",
+      "title": "Smart India Hackathon Internal Round",
+      "body": "Submit your 4-member team details using the CampusConnect LFG Board before Nov 30.",
+      "author": "Innovation Cell",
+      "category": "Event",
+      "date": "Yesterday",
+      "urgent": false
+    },
+    {
+      "id": "ann-3",
+      "title": "Central Library Extended Hours",
+      "body": "Reading Hall 1 & 2 will remain open until 11:30 PM during exam prep weeks.",
+      "author": "Campus Administration",
+      "category": "Facility",
+      "date": "2 days ago",
+      "urgent": false
+    }
+  ],
+  "personalNotes": [
+    {
+      "id": "note-1",
+      "ownerId": "stu-101",
+      "subject": "CS501 - DBMS",
+      "title": "BCNF vs 3NF Quick Rule",
+      "content": "In BCNF, for every non-trivial FD X -> Y, X MUST be a super key. 3NF allows prime attributes on RHS.",
+      "updatedAt": "Today, 08:30 AM"
+    },
+    {
+      "id": "note-2",
+      "ownerId": "stu-101",
+      "subject": "CS502 - OS",
+      "title": "Deadlock 4 Conditions (Coffman)",
+      "content": "1. Mutual Exclusion, 2. Hold & Wait, 3. No Preemption, 4. Circular Wait. Remember Banker's Algorithm complexity O(m*n^2).",
+      "updatedAt": "Yesterday"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "lfgPosts": [
+    {
+      "id": "lfg-1",
+      "title": "Need 1 Backend + 1 UI/UX Partner for Smart India Hackathon",
+      "category": "Hackathon",
+      "author": "Ananya Roy (CS 3rd Yr)",
+      "skillsNeeded": ["Node.js", "Bootstrap", "REST API", "Figma"],
+      "commitment": "Weekend Sprint",
+      "spotsLeft": 2,
+      "description": "Building an AI-assisted campus energy optimizer. Prototype pitch is ready, need API & clean dashboard help.",
+      "joined": false
+    },
+    {
+      "id": "lfg-2",
+      "title": "DBMS + OS Midterm Late-Night Study Squad",
+      "category": "Study Partner",
+      "author": "Karanjeet Singh (CS 3rd Yr)",
+      "skillsNeeded": ["SQL", "Normalization", "Deadlocks"],
+      "commitment": "Library Hall 1 (7-10 PM)",
+      "spotsLeft": 3,
+      "description": "Solving past 5 years PYQs together and quizzing each other on BCNF and CPU scheduling.",
+      "joined": false
+    },
+    {
+      "id": "lfg-3",
+      "title": "Robotics Club Line-Follower Lab Group",
+      "category": "Lab Group",
+      "author": "Devika Menon (ECE 2nd Yr)",
+      "skillsNeeded": ["Arduino", "C++", "PID Control"],
+      "commitment": "Tue/Thu 4 PM",
+      "spotsLeft": 1,
+      "description": "Looking for someone comfortable with PID tuning and sensor calibration for TechFest.",
+      "joined": false
+    }
+  ],
+  "skillSwaps": [
+    {
+      "id": "swap-1",
+      "user": "Vikram Joshi",
+      "branch": "3rd Yr IT",
+      "offering": "Premiere Pro Video Editing & Reels",
+      "seeking": "Debug Python Flask & Pandas script",
+      "duration": "2-hour session",
+      "status": "Open"
+    },
+    {
+      "id": "swap-2",
+      "user": "Tara Deshmukh",
+      "branch": "2nd Yr CSE",
+      "offering": "Acoustic Guitar Basics (Chords + Strumming)",
+      "seeking": "Multivariable Calculus Exam Prep",
+      "duration": "3 sessions",
+      "status": "Open"
+    },
+    {
+      "id": "swap-3",
+      "user": "Nikhil Bansal",
+      "branch": "4th Yr CSE",
+      "offering": "Mock DSA Interview & Resume Review",
+      "seeking": "Professional LinkedIn Headshot Photography",
+      "duration": "1 hour",
+      "status": "Open"
+    }
+  ],
+  "marketplace": [
+    {
+      "id": "mkt-1",
+      "title": "Casio fx-991EX Classwiz Scientific Calculator",
+      "type": "Sell",
+      "price": "Rs. 650",
+      "condition": "Like New (Used 1 sem)",
+      "seller": "Pranav Kulkarni (4th Yr)",
+      "category": "Electronics",
+      "pickup": "Hostel C / Library",
+      "reserved": false
+    },
+    {
+      "id": "mkt-2",
+      "title": "White Chemistry/Workshop Lab Coat (Size M)",
+      "type": "Rent",
+      "price": "Rs. 80 / sem",
+      "condition": "Clean & Washed",
+      "seller": "Shreya Ghosh (3rd Yr)",
+      "category": "Lab Gear",
+      "pickup": "Block A Porch",
+      "reserved": false
+    },
+    {
+      "id": "mkt-3",
+      "title": "Operating System Concepts (Silberschatz) 10th Ed",
+      "type": "Sell",
+      "price": "Rs. 320",
+      "condition": "Highlighted key chapters",
+      "seller": "Aditya Rao (4th Yr)",
+      "category": "Textbooks",
+      "pickup": "Cafeteria",
+      "reserved": false
+    },
+    {
+      "id": "mkt-4",
+      "title": "90L Dorm Mini-Fridge (Haier)",
+      "type": "Sell",
+      "price": "Rs. 4,200",
+      "condition": "Working perfectly, graduating senior",
+      "seller": "Ritu Sharma (Final Yr)",
+      "category": "Dorm Essentials",
+      "pickup": "Girls Hostel Gate",
+      "reserved": false
+    }
+  ]
+}
